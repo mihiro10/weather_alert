@@ -1,14 +1,4 @@
 {
-  "2026-12-12": {
-    "last_alerted": {
-      "weather_code": 53,
-      "temp_max": 13.6,
-      "temp_min": 8.1,
-      "precipitation": 5.4,
-      "recorded_at": "2026-12-05T05:58:09.908044+09:00"
-    },
-    "last_checked": "2026-12-08T11:15:45.336333+09:00"
-  },
   "2026-12-13": {
     "last_checked": "2026-12-09T20:39:31.916062+09:00",
     "last_alerted": {
@@ -57,7 +47,7 @@
       "precipitation": 19.5,
       "recorded_at": "2026-12-12T18:44:16.808838+09:00"
     },
-    "last_checked": "2026-12-12T18:44:16.808838+09:00"
+    "last_checked": "2026-12-13T13:38:15.092678+09:00"
   },
   "2026-12-18": {
     "last_alerted": {
@@ -67,16 +57,26 @@
       "precipitation": 0.0,
       "recorded_at": "2026-12-11T08:03:14.763354+09:00"
     },
-    "last_checked": "2026-12-12T18:44:16.808838+09:00"
+    "last_checked": "2026-12-13T13:38:15.092678+09:00"
   },
   "2026-12-19": {
     "last_alerted": {
-      "weather_code": 51,
-      "temp_max": 13.2,
-      "temp_min": 5.1,
-      "precipitation": 0.2,
-      "recorded_at": "2026-12-12T00:21:12.001123+09:00"
+      "weather_code": 61,
+      "temp_max": 15.5,
+      "temp_min": 8.4,
+      "precipitation": 3.2,
+      "recorded_at": "2026-12-13T13:38:15.092678+09:00"
     },
-    "last_checked": "2026-12-12T18:44:16.808838+09:00"
+    "last_checked": "2026-12-13T13:38:15.092678+09:00"
+  },
+  "2026-12-20": {
+    "last_alerted": {
+      "weather_code": 81,
+      "temp_max": 11.2,
+      "temp_min": 9.9,
+      "precipitation": 58.8,
+      "recorded_at": "2026-12-13T13:38:15.092678+09:00"
+    },
+    "last_checked": "2026-12-13T13:38:15.092678+09:00"
   }
 }
